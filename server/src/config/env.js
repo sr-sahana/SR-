@@ -7,7 +7,7 @@ export const env = {
   nodeEnv: process.env.NODE_ENV || 'development',
   frontendOrigins: (process.env.FRONTEND_ORIGIN || 'http://localhost:5173')
     .split(',')
-    .map((o) => o.trim())
+    .map((o) => o.trim().replace(/\/$/, ''))
     .filter(Boolean),
   supabaseUrl: process.env.SUPABASE_URL?.trim() || '',
   supabasePublicKey:
