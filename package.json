@@ -1,0 +1,38 @@
+{
+  "name": "sr-clothing-admin",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --config apps/main/vite.config.js",
+    "dev:main": "vite --config apps/main/vite.config.js",
+    "dev:admin": "vite --config apps/admin/vite.config.js",
+    "dev:staff": "vite --config apps/staff/vite.config.js",
+    "dev:all": "node scripts/devAll.mjs",
+    "build": "vite build --config apps/main/vite.config.js && vite build --config apps/admin/vite.config.js && vite build --config apps/staff/vite.config.js",
+    "build:main": "vite build --config apps/main/vite.config.js",
+    "build:admin": "vite build --config apps/admin/vite.config.js",
+    "build:staff": "vite build --config apps/staff/vite.config.js",
+    "preview": "vite preview --config apps/main/vite.config.js",
+    "preview:main": "vite preview --config apps/main/vite.config.js",
+    "preview:admin": "vite preview --config apps/admin/vite.config.js",
+    "preview:staff": "vite preview --config apps/staff/vite.config.js",
+    "lint": "eslint src apps"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.1",
+    "lucide-react": "^0.475.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^7.1.5"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.19.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "eslint": "^9.19.0",
+    "eslint-plugin-react-hooks": "^5.1.0",
+    "postcss": "^8.5.1",
+    "tailwindcss": "^3.4.17"
+  }
+}

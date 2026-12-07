@@ -1,0 +1,17 @@
+# Dependencies & build
+node_modules/
+server/node_modules/
+dist/
+
+# Environment variables & local credentials (never commit secrets)
+.env
+.env.local
+.env.*.local
+server/.env
+server/.env.local
+password.txt
+rzp-key.csv
+
+# OS / Editor
+.DS_Store
+Thumbs.db

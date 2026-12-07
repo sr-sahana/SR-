@@ -1,0 +1,123 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Admin Portal Tokens */
+  --sr-black: #171717;
+  --sr-ivory: #F7F4EF;
+  --sr-gold: #D6B76A;
+  --sr-gold-dark: #9F7F33;
+  --sr-white: #FFFFFF;
+  --sr-border: #E5DFD5;
+  --sr-muted: #66635E;
+
+  /* Storefront & Staff Dark Editorial Luxury Tokens (ref/DESIGN.md) */
+  --ed-canvas-rgb: 23 23 23;
+  --ed-canvas-soft-rgb: 29 28 27;
+  --ed-surface-rgb: 34 33 32;
+  --ed-surface-raised-rgb: 42 40 38;
+  --ed-surface-hover-rgb: 51 48 44;
+  --ed-text-primary-rgb: 244 240 233;
+  --ed-text-secondary-rgb: 195 186 174;
+  --ed-text-muted-rgb: 146 137 126;
+  --ed-accent-rgb: 201 154 88;
+  --ed-accent-light-rgb: 224 185 120;
+  --ed-accent-deep-rgb: 149 107 54;
+  --ed-border-rgb: 64 59 53;
+  --ed-border-strong-rgb: 102 83 60;
+  --ed-success-rgb: 120 168 138;
+  --ed-warning-rgb: 213 164 95;
+  --ed-error-rgb: 212 119 112;
+
+  --ed-canvas: #171717;
+  --ed-canvas-soft: #1D1C1B;
+  --ed-surface: #222120;
+  --ed-surface-raised: #2A2826;
+  --ed-surface-hover: #33302C;
+  --ed-text-primary: #F4F0E9;
+  --ed-text-secondary: #C3BAAE;
+  --ed-text-muted: #92897E;
+  --ed-accent: #C99A58;
+  --ed-accent-light: #E0B978;
+  --ed-accent-deep: #956B36;
+  --ed-border: #403B35;
+  --ed-border-strong: #66533C;
+  --ed-hairline: rgba(238, 226, 208, 0.10);
+  --ed-success: #78A88A;
+  --ed-warning: #D5A45F;
+  --ed-error: #D47770;
+  --ed-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+  --ed-shadow-soft: 0 8px 24px rgba(0, 0, 0, 0.20);
+}
+
+/* Warm Ivory Editorial Admin Theme scoped strictly to apps/admin */
+.admin-light {
+  --ed-canvas-rgb: 250 248 244;
+  --ed-canvas-soft-rgb: 245 242 235;
+  --ed-surface-rgb: 255 255 255;
+  --ed-surface-raised-rgb: 247 245 240;
+  --ed-surface-hover-rgb: 239 235 227;
+  --ed-text-primary-rgb: 24 24 27;
+  --ed-text-secondary-rgb: 63 63 70;
+  --ed-text-muted-rgb: 113 113 122;
+  --ed-accent-rgb: 24 24 27;
+  --ed-accent-light-rgb: 154 110 42;
+  --ed-accent-deep-rgb: 120 84 28;
+  --ed-border-rgb: 230 224 212;
+  --ed-border-strong-rgb: 204 194 176;
+  --ed-success-rgb: 22 163 74;
+  --ed-warning-rgb: 180 83 9;
+  --ed-error-rgb: 220 38 38;
+  --ed-shadow: 0 10px 28px rgba(24, 24, 27, 0.08);
+  --ed-shadow-soft: 0 1px 3px rgba(24, 24, 27, 0.04), 0 6px 16px rgba(24, 24, 27, 0.03);
+}
+
+@layer base {
+  html {
+    font-family: 'DM Sans', Inter, system-ui, sans-serif;
+    color: var(--sr-black);
+    background-color: var(--sr-ivory);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #C99A58;
+    outline-offset: 2px;
+  }
+}
+
+.ed-atmosphere {
+  background: linear-gradient(135deg, #1B1A19 0%, #141414 65%, #201D19 100%);
+}
+
+.admin-light .ed-atmosphere,
+.admin-light.ed-atmosphere {
+  background: #FAF8F4;
+}
+
+.ed-gold-gradient {
+  background: linear-gradient(135deg, #E0B978 0%, #C99A58 55%, #B98243 100%);
+}
+
+.admin-light .ed-gold-gradient {
+  background: linear-gradient(135deg, #18181B 0%, #27272A 100%);
+  color: #FFFFFF;
+}
+
+.ed-raised-panel {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.035), rgba(255, 255, 255, 0.008));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
